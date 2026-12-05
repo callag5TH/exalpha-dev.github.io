@@ -1,3 +1,1 @@
-# Extension 16.05 website mirror
-
-This is a mirror of the site from around the release of Lilypad. If a link leads to about:blank that means we haven't recovered it yet.
+# This, is a recovered website from the release of Lilypad by an unknown person i havent met since the release of Alpha 1.0.4.
